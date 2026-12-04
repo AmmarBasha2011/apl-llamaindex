@@ -24,7 +24,7 @@ pip install llama_index
 
 ## الكلمات اللي بتضيفها
 
-**2894 عنصراً عربياً** (الدوال: 2298، الثوابت: 596).
+**2892 عنصراً عربياً** (الدوال: 2296، الثوابت: 596).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -1567,8 +1567,6 @@ pip install llama_index
 | `لاما_كور_ميموري_ميموري_أساس_ميموري_بلوك_ابوت` | `llama_index.core.memory.memory.BaseMemoryBlock.aput` | دالة |
 | `لاما_كور_ميموري_ميموري_أساس_ميموري_بلوك_اترونكات` | `llama_index.core.memory.memory.BaseMemoryBlock.atruncate` | دالة |
 | `لاما_كور_ميموري_ميموري_أساس_ميموري_بلوك_اجيت` | `llama_index.core.memory.memory.BaseMemoryBlock.aget` | دالة |
-| `لاما_كور_ميموري_ميموري_أساس_ميموري_بلوك_قائمة_انوتاتيد_اتحاد_نص_بلوك_يماج_بلوك_اوديو_بلوك_فيديو_بلوك_دوكومينت_بلوك_ذاكرة_مؤقتة_بوينت_سيتابل_بلوك_سيتاتيون_بلوك_ثينكينج_بلوك_تول_استدعاء_بلوك_فيلد_معلومات_انوتاتيون_لاشيء_نوع_ريكويريد_صحيح_ديسكريميناتور_بلوك_نوع` | `llama_index.core.memory.memory.BaseMemoryBlock[List[Annotated[Union[TextBlock, ImageBlock, AudioBlock, VideoBlock, DocumentBlock, CachePoint, CitableBlock, CitationBlock, ThinkingBlock, ToolCallBlock], FieldInfo(annotation=NoneType, required=True, discriminator='block_type')]]]` | دالة |
-| `لاما_كور_ميموري_ميموري_أساس_ميموري_بلوك_نص` | `llama_index.core.memory.memory.BaseMemoryBlock[str]` | دالة |
 | `لاما_كور_ميموري_ميموري_بلوكس_ستاتيك_ستاتيك_ميموري_بلوك` | `llama_index.core.memory.memory_blocks.static.StaticMemoryBlock` | دالة |
 | `لاما_كور_ميموري_ميموري_بلوكس_ستاتيك_ستاتيك_ميموري_بلوك_فاليدات_ستاتيك_كونتينت` | `llama_index.core.memory.memory_blocks.static.StaticMemoryBlock.validate_static_content` | دالة |
 | `لاما_كور_ميموري_ميموري_بلوكس_فاكت_جلب_افتراضي_لم` | `llama_index.core.memory.memory_blocks.fact.get_default_llm` | دالة |
